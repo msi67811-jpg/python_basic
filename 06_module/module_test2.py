@@ -1,3 +1,3 @@
-import module_test
+import python_module_test
 
-module_test.hello()
+python_module_test.hello()

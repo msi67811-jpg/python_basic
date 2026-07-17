@@ -1,2 +1,2 @@
-def team_developer():
+def developers():
     return '개발자: 산골 카피바라'
